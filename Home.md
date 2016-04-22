@@ -17,7 +17,7 @@ O robô monitora as mudanças recentes de todos projetos luśfonos e exibe ediç
 ### Avisos antivandalismo
 Os avisos antivandalismos podem ser ligados no canal #wikipedia-pt-bots com o comando !avisos. Ao ser ligado serão exibidas edições de IPs, disparos de filtros antivandalismo, bloqueios e edições consideradas suspeitas.
 
-As edições consederadas suspeitas são edições feitas por usuários que dispararam filtros antivandalismo recentemente, foram revertidos recentemente e/ou usuários que têm registro de bloqueio.
+As edições consideradas suspeitas são edições feitas por usuários que dispararam filtros antivandalismo recentemente, foram revertidos recentemente e/ou usuários que têm registro de bloqueio.
 
 ### !admin
 Quando o comando !admin é usado em um canal que não o #wikipedia-pt, o robô irá avisar no #wikipedia-pt que tem alguém chamando administradores em outro canal.
@@ -41,7 +41,7 @@ Cada canal irá vigiar apenas páginas de sua respectiva wiki. Mais de uma pági
 
 Podem-se usar prefixos em vez do título completo da página, para isso utitlise "%" no final do título. Por exemplo X% irá exibir qualquer página começadas por X.
 
-**!mr[+-]**: Liga as mudanças recentes no canal usando flags, use !mr+ para adicionar flags, !mr- para remover e !mr= para indicar quais flags devem estar ligadas, use !mr= sem argumentos (nenhma flag) para desligar.
+**!mr[+-=]**: Liga as mudanças recentes no canal usando flags, use !mr+ para adicionar flags, !mr- para remover e !mr= para indicar quais flags devem estar ligadas, use !mr= sem argumentos (nenhma flag) para desligar.
 
 | Flag | Descrição |
 | ---- | --------- |
