@@ -35,6 +35,8 @@ Os comandos marcados com [+-] devem ser usados com um "+" na frente para adicion
 
 **!link** e **!sem link**: Liga e desliga os wikilinks para o canal (ver detalhes acima)
 
+**!conhecido[+-] \<nick\>**: Marca o nick como um nick conhecido, isso evita que o robô dê boas vindas no canal #wikipedia-pt-ajuda.
+
 **!vigiar[+-]**: Adiciona (+) ou remove (-) páginas vigiadas no canal.
 
 Cada canal irá vigiar apenas páginas de sua respectiva wiki. Mais de uma página pode ser incluida no mesmo comando separadas por vírgula.
@@ -61,8 +63,6 @@ Podem-se usar prefixos em vez do título completo da página, para isso utitlise
 **!saia**: Faz o robô sair do canal
 
 **!reload**: Faz o módulo de funções do robô ser recarregado. Isso evita ter que reiniciar o robô cada vez que seu código for editado.
-
-**!conhecido[+-] \<nick\>**: Marca o nick como um nick conhecido, isso evita que o robô dê boas vindas no canal #wikipedia-pt-ajuda.
 
 **!phab[+-] \<termo\>** Adiciona (+) ou remove (-) termos do feed do Phabricator que devem ser notificados no canal #wikipedia-pt-tecn. Na notificação o termo que foi encontrado aparece sublinhado.
 
