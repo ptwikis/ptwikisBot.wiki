@@ -67,3 +67,7 @@ Podem-se usar prefixos em vez do título completo da página, para isso utitlise
 **!phab[+-] \<termo\>** Adiciona (+) ou remove (-) termos do feed do Phabricator que devem ser notificados no canal #wikipedia-pt-tecn. Na notificação o termo que foi encontrado aparece sublinhado.
 
 **!raw \<comando\>** Faz o robô enviar o comando diretamente ao servidor IRC, da mesma forma que é feita quando se utiliza o comando /raw ou /quote, isso é útil para testes ou para usar comandos para os quais ainda não existem funções próprias.
+
+**!kick \<nick\>** Chuta o usuário de todos os canais em que o robô estiver.
+
+**!kb \<nick\>** Bane o usuário no canal #wikipedia-pt-ops (banimentos neste canal são automaticamente replicados nos outros canais -pt), e chuta o usuário de todos canais em que o robô estiver.
