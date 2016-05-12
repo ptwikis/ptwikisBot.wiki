@@ -28,6 +28,9 @@ O robô monitora as mudanças no Phabricator e Gerrit e notifica em #wikipedia-p
 ### Commits no GitHub
 O robô notifica em #wikipedia-pt-tecn os commits de repositórios do GitHub notificados através do webhook.
 
+### Viu esse nick?
+O robô informa a última vez que viu um nick através do comando !viu \<nick\>.
+
 ### Olá
 O robô responde Olá/Oi/Hello/Hola quando se diz oi ptwikisBot. É um robô educado :wink:. Isso também serve como um ping, e ao dizer oi robôs ou oi wm-bot o wm-bot também responde se o relay dele estiver ligado no canal.
 
@@ -35,6 +38,8 @@ O robô responde Olá/Oi/Hello/Hola quando se diz oi ptwikisBot. É um robô edu
 Os comandos marcados com [+-] devem ser usados com um "+" na frente para adicionar itens, "-" para remover e sem sinal para exibir os itens que estão na respectiva lista.
 
 **!admin**: Chama administradores no canal #wikipedia-pt (ver detalhes acima)
+
+**!viu \<nick\>**: Mostra a quanto tempo viu um determinado nick pela última vez. Também pode ser usado no formato !viu [o|a] \<nick\>[?].
 
 ### Comandos restritos para quem possui cloak Wikimedia
 **!avisos**: Liga os avisos antivandalismo (ver detalhes acima)
