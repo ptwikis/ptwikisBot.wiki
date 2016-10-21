@@ -2,7 +2,7 @@
 
 ptwikisBot é um robô IRC que fica nos canais dos projetos lusófonos da wikimedia na rede freenode.
 
-O ptwikisBot está nos canais #wikipedia-pt, #wikimedia-br, #wuikimedia-pt, #wiktionary-pt, #wikibooks-pt, #wikivoyage-pt, #wikiversity-pt, #wikisource-pt, #wikiquote-pt, #wikinews-pt, #wikidata-pt, #wikipedia-pt-bots, #wikipedia-pt-tecn, #wikipedia-pt-social, #wikipedia-pt-ajuda, #wikipedia-pt-admins e #wikipedia-pt-ops.
+O ptwikisBot está nos canais #wikipedia-pt, #wikimedia-br, #wuikimedia-pt, #wiktionary-pt, #wikibooks-pt, #wikivoyage-pt, #wikiversity-pt, #wikisource-pt, #wikiquote-pt, #wikinews-pt, #wikidata-pt, #wikipedia-pt-bots, #mediawiki-pt, #wikimedia-ajuda, #wikipedia-pt-admins e #wikimedia-ops-pt.
 
 ## Funções
 
@@ -23,10 +23,10 @@ As edições consideradas suspeitas são edições feitas por usuários que disp
 Quando o comando !admin é usado em um canal que não o #wikipedia-pt, o robô irá avisar no #wikipedia-pt que tem alguém chamando administradores em outro canal.
 
 ### Feed do Phabricator e Gerrit
-O robô monitora as mudanças no Phabricator e Gerrit e notifica em #wikipedia-pt-tecn quando um termo previamente configurado é encontrado no feed.
+O robô monitora as mudanças no Phabricator e Gerrit e notifica em #mediawiki-pt quando um termo previamente configurado é encontrado no feed.
 
 ### Commits no GitHub
-O robô notifica em #wikipedia-pt-tecn os commits de repositórios do GitHub notificados através do webhook.
+O robô notifica em #mediawiki-pt os commits de repositórios do GitHub notificados através do webhook.
 
 ### Viu esse nick?
 O robô informa a última vez que viu um nick através do comando !viu \<nick\>.
@@ -46,7 +46,7 @@ Os comandos marcados com [+-] devem ser usados com um "+" na frente para adicion
 
 **!link** e **!sem link**: Liga e desliga os wikilinks para o canal (ver detalhes acima)
 
-**!conhecido[+-] \<nick\>**: Marca o nick como um nick conhecido, isso evita que o robô dê boas vindas no canal #wikipedia-pt-ajuda.
+**!conhecido[+-] \<nick\>**: Marca o nick como um nick conhecido, isso evita que o robô dê boas vindas no canal #wikimedia-ajuda.
 
 **!vigiar[+-] \<página\>**: Adiciona (+) ou remove (-) páginas vigiadas no canal.
 
@@ -65,7 +65,7 @@ Podem-se usar prefixos em vez do título completo da página, para isso utitlise
 | filtro | Disparos de filtros que desautorizam. |
 | registro[/tipo] | Se não informado o tipo, exibe todos registros; se informado um tipo, exibe os registros desse tipo, por exemplo !mr registro/newusers exibe os registros que aparecem em [Especial:Registro/newusers](https://pt.wikipedia.org/wiki/Especial:Registo/newusers). |
 
-**!phab[+-] \<termo\>** Adiciona (+) ou remove (-) termos do feed do Phabricator  e Gerrit que devem ser notificados no canal #wikipedia-pt-tecn. Na notificação o termo que foi encontrado aparece sublinhado.
+**!phab[+-] \<termo\>** Adiciona (+) ou remove (-) termos do feed do Phabricator  e Gerrit que devem ser notificados no canal #wikimedia-pt. Na notificação o termo que foi encontrado aparece sublinhado.
 
 ### Comandos restritos para wikiadmins e operadores do robô
 O grupo wikiadmin é reservado para os usuários que são adminstradores nos projetos wikimedia lusófonos. Wikiadmins são convidados ao canal #wikipedia-pt-admins (canal privado) pelo robô caso não entrem nele após entrar em #wikipedia-pt.
